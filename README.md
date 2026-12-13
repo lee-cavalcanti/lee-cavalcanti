@@ -1,71 +1,164 @@
- <div align="center">
-
-`[LEE]`
-
 # `N9`
-
-### `PLAYER_01 : HERMIT`
-
-**FRONT-END DEVELOPER & GRAPHIC DESIGNER**
-
-`STATUS: OFF-GRID` · `ACCESS: RESTRICTED` · `VER. 26.12`
-
-</div>
-
----
-
-### `01 // DOSSIER`
-
-- **CLASS:** Independent Front-End Developer & Graphic Designer
-- **BUILD:** Hand-coded interfaces, custom CSS layouts, bespoke web components, visual identities, typography, and editorial graphics.
-- **METHOD:** No bloated templates. No unnecessary dependencies. Built from scratch.
-- **SERVER:** Remote // Worldwide
-- **DISPATCH:** `SELECTIVE COMMISSIONS`
-
----
-
-### `02 // LOADOUT`
-
-| SLOT | EQUIPPED |
-| :--- | :--- |
-| **`[CODE]`** | `HTML5` · `CSS3` · `JavaScript` · `React` · `Vite` · `Tailwind CSS` |
-| **`[VISUAL]`** | `Brand Identity` · `Typography` · `Editorial Design` · `Posters & Flyers` |
-| **`[SYSTEM]`** | `VS Code` · `Git` · `GitHub` · `Blogger` · `Carrd` · `Notion` |
-
----
-
-### `03 // LOGS & STAGES`
-
-- **`[STAGE_01 // N9 STUDIO]`** — Custom web architecture, responsive interfaces, and bespoke UI components developed from scratch.
-- **`[STAGE_02 // UDINESE BRASIL]`** — Custom squad tables, player cards, and interactive match widgets developed for [udinesebrasil.blogspot.com](https://udinesebrasil.blogspot.com).
-- **`[STAGE_03 // GRAPHIC OPS]`** — Visual identities, underground posters, event graphics, and editorial design systems.
-
----
-
-### `04 // ENCRYPTED FILE`
-
-> `ORIGIN` :: **UNKNOWN // N9**  
-> `ARCHETYPE` :: **UNDERGROUND / OFF-GRID BUILDER**  
-> `COMPANION` :: **#0094 [GHOST/POISON]**  
-> `FIRST SYNC` :: **#0001 [GRASS/POISON]**  
-> `FUEL` :: **RICE + EVERYTHING**  
-> `HOSTILE TO` :: **FASCISTS & NAZIS**  
-> `PASSIVE` :: **NO TEMPLATES. RAW CODE & TYPE ONLY.**
-
----
-
-### `05 // SIGNAL`
-
-- **GitHub:** [@lee-cavalcanti](https://github.com/lee-cavalcanti)
-- **LinkedIn:** [in/leecavalcanti](https://www.linkedin.com/in/leecavalcanti/)
-- **Portfolio:** [leecavalcanti.carrd.co](https://leecavalcanti.carrd.co/)
-
----
+### `CLASSIFIED CHARACTER FILE`
 
 <div align="center">
 
-`END OF FILE // N9`
+`SUBJECT_001 :: LEE CAVALCANTI`
 
-**BUILT INDEPENDENTLY. DEPLOYED WORLDWIDE.**
+**[ PLAYER_01 — THE HERMIT ]**
+
+`FILE STATUS: ACTIVE` · `ACCESS: RESTRICTED` · `REVISION: 26.12`
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+`IDENTITY RECORD // 001`
+
+</div>
+
+| FIELD | DATA |
+|:---|:---|
+| `DESIGNATION` | LEE / N9 |
+| `CLASS` | Front-End Developer |
+| `SUBCLASS` | Graphic Designer |
+| `ARCHETYPE` | The Hermit |
+| `LEVEL` | 30 |
+| `ALIGNMENT` | Independent |
+| `ORIGIN` | Northeast Brazil |
+| `AFFILIATION` | N9 Studio |
+| `STATUS` | Active / Off-grid |
+
+---
+
+## `01 // CHARACTER ATTRIBUTES`
+
+*Core abilities, acquired skills and areas of expertise.*
+
+| ATTRIBUTE | SPECIALIZATION |
+|:---|:---|
+| `[ CODE ]` | Front-End Development |
+| `[ VISUAL ]` | Graphic & Editorial Design |
+| `[ LANGUAGE ]` | Literary Translation & Writing |
+| `[ ART ]` | Illustration & Visual Arts |
+| `[ SYSTEM ]` | Web Development & Interface Design |
+| `[ SPECIAL ]` | Creative Direction & Problem Solving |
+
+---
+
+## `02 // EQUIPMENT & INVENTORY`
+
+*Currently equipped tools, software and resources.*
+
+**`[ SLOT_01 ] DEVELOPMENT KIT`**
+
+- HTML5 / CSS3 / JavaScript
+- React / Vite / Tailwind CSS
+- Visual Studio Code
+- Git / GitHub
+
+**`[ SLOT_02 ] VISUAL ARSENAL`**
+
+- Graphic Design
+- Brand Identity & Visual Systems
+- Typography
+- Editorial Design & Layout
+- Posters & Event Graphics
+- Digital Illustration
+
+**`[ SLOT_03 ] AUXILIARY TOOLS`**
+
+- Carrd
+- Blogger
+- Notion
+- Adobe Creative Suite
+
+---
+
+## `03 // QUEST LOG`
+
+*Selected projects, independent operations and collaborative missions.*
+
+| ID | OPERATION | RECORD |
+|:---|:---|:---|
+| `001` | N9 STUDIO | Independent web development & visual design |
+| `002` | UDINESE BRASIL | Custom interfaces, player profiles & interactive widgets |
+| `003` | GRAPHIC OPS | Visual identities, editorial layouts & event graphics |
+
+**EXTERNAL PROJECT ACCESS:** [UDINESE BRASIL](https://udinesebrasil.blogspot.com)
+
+---
+
+## `04 // PASSIVE TRAITS`
+
+*Behavioral patterns and inherent characteristics.*
+
+- Independent thinking
+- Multidisciplinary perspective
+- Attention to detail
+- Self-directed learning
+- Experimental approach
+- Preference for unconventional solutions
+- Strong inclination towards creative autonomy
+
+---
+
+## `05 // PERSONAL ARCHIVE`
+
+**`[ FILE_001 ] INTERESTS & REFERENCES`**
+
+- Literature, poetry & philosophy
+- Medieval history & dark romanticism
+- Old internet culture & digital nostalgia
+- Typography & visual experimentation
+- Music, cinema & independent art
+- Nature, astronomy & mythology
+
+**`[ FILE_002 ] CLASSIFIED NOTES`**
+
+| RECORD | ENTRY |
+|:---|:---|
+| `MOTTO` | Create independently. Think critically. |
+| `ENVIRONMENT` | Quiet / Nocturnal |
+| `WORKING METHOD` | Independent / Remote / International |
+| `OPPOSED TO` | Fascism, Nazism and all forms of intolerance |
+| `CORE DIRECTIVE` | No unnecessary noise. No disposable templates. Build with intention. |
+
+---
+
+## `06 // CELESTIAL PROFILE`
+
+*Astrological alignment and celestial coordinates.*
+
+| ELEMENT | RECORD |
+|:---|:---|
+| `SUN` | Cancer ♋ |
+| `MOON` | Aries ♈ |
+| `RISING` | Taurus ♉ |
+| `VENUS` | Gemini ♊ |
+| `ELEMENT` | Water / Cardinal |
+| `RULING PLANET` | Moon |
+| `CELESTIAL ARCHETYPE` | The Moonchild |
+
+`COSMIC NOTE:` Emotional depth, independent instincts and an unconventional mind.
+
+---
+
+## `07 // EXTERNAL CONNECTIONS`
+
+*Authorized communication channels and external access points.*
+
+| NETWORK | ACCESS POINT |
+|:---|:---|
+| `GITHUB` | [@lee-cavalcanti](https://github.com/lee-cavalcanti) |
+| `LINKEDIN` | [in/leecavalcanti](https://www.linkedin.com/in/leecavalcanti/) |
+| `PORTFOLIO` | [leecavalcanti.carrd.co](https://leecavalcanti.carrd.co/) |
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+`END OF CLASSIFIED RECORD`
+
+**N9 // INDEPENDENT BY DESIGN**
+
+`FILE_001 :: ARCHIVED IN THE PRESENT`
+
+<sub>© 2026 — LEE CAVALCANTI · ALL RECORDS SUBJECT TO REVISION.</sub>
 
 </div>
