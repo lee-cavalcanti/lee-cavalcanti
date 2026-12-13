@@ -1,163 +1,211 @@
-# `N9`
-### `CLASSIFIED CHARACTER FILE`
+# N9
+### PERSONNEL DOSSIER // INTELLIGENCE DIVISION
 
 <div align="center">
 
-`SUBJECT_001 :: LEE CAVALCANTI`
+<img src="https://img.shields.io/badge/N9-SECURE_SYSTEMS-00FF9C?style=for-the-badge&labelColor=090909" />
+<img src="https://img.shields.io/badge/INTELLIGENCE-DIVISION-00D9FF?style=for-the-badge&labelColor=090909" />
+<img src="https://img.shields.io/badge/CLEARANCE-LEVEL_04-A855F7?style=for-the-badge&labelColor=090909" />
+
+<br><br>
+
+`N9 / SECURE SYSTEMS / PERSONNEL DATABASE`
+
+# LEE CAVALCANTI
 
 **[ PLAYER_08 — THE HERMIT ]**
 
-`FILE STATUS: ACTIVE` · `ACCESS: RESTRICTED` · `REVISION: 26.12`
+<img src="https://img.shields.io/badge/SUBJECT_ID-001-00FF9C?style=flat-square&labelColor=090909" />
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-00D9FF?style=flat-square&labelColor=090909" />
+<img src="https://img.shields.io/badge/REVISION-26.12-A855F7?style=flat-square&labelColor=090909" />
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<img src="https://img.shields.io/badge/DOCUMENT-PUBLIC_DOSSIER-00D9FF?style=flat-square&labelColor=090909" />
+<img src="https://img.shields.io/badge/CLEARANCE-LEVEL_04-A855F7?style=flat-square&labelColor=090909" />
 
-`IDENTITY RECORD // 001`
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+**PERSONNEL RECORD // 001**
+
+*Independent operations. Multidisciplinary expertise. Autonomous execution.*
 
 </div>
 
-| FIELD | DATA |
+---
+
+## `00 // IDENTIFICATION RECORD`
+
+| IDENTIFICATION | RECORD |
 |:---|:---|
-| `DESIGNATION` | LEE / N9 |
-| `CLASS` | Front-End Developer |
-| `SUBCLASS` | Graphic Designer |
-| `ARCHETYPE` | The Hermit |
-| `LEVEL` | 30 |
-| `ALIGNMENT` | Independent |
-| `ORIGIN` | Northeast Brazil |
+| `LEGAL DESIGNATION` | Lee Cavalcanti |
+| `CALLSIGN` | THE HERMIT |
+| `PERSONNEL ID` | PLAYER_08 |
+| `PRIMARY DISCIPLINE` | Front-End Development |
+| `SECONDARY DISCIPLINE` | Graphic & Visual Design |
+| `ADDITIONAL EXPERTISE` | Writing, Translation & Visual Arts |
+| `OPERATING MODEL` | Independent / Remote / International |
+| `BASE OF OPERATIONS` | Northeast Brazil |
 | `AFFILIATION` | N9 Studio |
-| `STATUS` | Active / Off-grid |
+| `CURRENT STATUS` | <img src="https://img.shields.io/badge/ACTIVE-00FF9C?style=flat-square&labelColor=090909" /> |
 
 ---
 
-## `01 // CHARACTER ATTRIBUTES`
+## `01 // CAPABILITY MATRIX`
 
-*Core abilities, acquired skills and areas of expertise.*
+*Core competencies, technical disciplines and areas of specialization.*
 
-| ATTRIBUTE | SPECIALIZATION |
+| DIVISION | CAPABILITY |
 |:---|:---|
-| `[ CODE ]` | Front-End Development |
-| `[ VISUAL ]` | Graphic & Editorial Design |
-| `[ LANGUAGE ]` | Literary Translation & Writing |
-| `[ ART ]` | Illustration & Visual Arts |
-| `[ SYSTEM ]` | Web Development & Interface Design |
-| `[ SPECIAL ]` | Creative Direction & Problem Solving |
+| <img src="https://img.shields.io/badge/DEV-00FF9C?style=flat-square&labelColor=090909" /> | Front-End Development |
+| <img src="https://img.shields.io/badge/UI_UX-00D9FF?style=flat-square&labelColor=090909" /> | Interface Design & Digital Experiences |
+| <img src="https://img.shields.io/badge/VIS-A855F7?style=flat-square&labelColor=090909" /> | Graphic & Editorial Design |
+| <img src="https://img.shields.io/badge/ID-FF3CAC?style=flat-square&labelColor=090909" /> | Brand Identity & Visual Systems |
+| <img src="https://img.shields.io/badge/LANG-D4AF37?style=flat-square&labelColor=090909" /> | Literary Translation & Writing |
+| <img src="https://img.shields.io/badge/ART-A855F7?style=flat-square&labelColor=090909" /> | Illustration & Visual Arts |
+| <img src="https://img.shields.io/badge/STRAT-00D9FF?style=flat-square&labelColor=090909" /> | Creative Direction & Problem Solving |
 
 ---
 
-## `02 // EQUIPMENT & INVENTORY`
+## `02 // TECHNICAL INFRASTRUCTURE`
 
-*Currently equipped tools, software and resources.*
+*Development environments, production tools and operational resources.*
 
-**`[ SLOT_01 ] DEVELOPMENT KIT`**
+**`[ CORE_01 ] DEVELOPMENT ENVIRONMENT`**
 
-- HTML5 / CSS3 / JavaScript
-- React / Vite / Tailwind CSS
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=090909" />
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=090909" />
+<img src="https://img.shields.io/badge/VITE-646CFF?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/TAILWIND-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+
 - Visual Studio Code
 - Git / GitHub
 
-**`[ SLOT_02 ] VISUAL ARSENAL`**
+**`[ CORE_02 ] VISUAL PRODUCTION`**
 
 - Graphic Design
 - Brand Identity & Visual Systems
-- Typography
+- Typography & Art Direction
 - Editorial Design & Layout
 - Posters & Event Graphics
 - Digital Illustration
 
-**`[ SLOT_03 ] AUXILIARY TOOLS`**
+**`[ CORE_03 ] AUXILIARY SYSTEMS`**
 
-- Carrd
-- Blogger
-- Notion
-- Adobe Creative Suite
+<img src="https://img.shields.io/badge/ADOBE_CREATIVE_SUITE-DA1F26?style=flat-square&logo=adobe&logoColor=white" />
+<img src="https://img.shields.io/badge/CARRD-00D9FF?style=flat-square&labelColor=090909" />
+<img src="https://img.shields.io/badge/BLOGGER-FF5722?style=flat-square&logo=blogger&logoColor=white" />
+<img src="https://img.shields.io/badge/NOTION-FFFFFF?style=flat-square&logo=notion&logoColor=090909" />
 
 ---
 
-## `03 // QUEST LOG`
+## `03 // OPERATIONAL RECORD`
 
-*Selected projects, independent operations and collaborative missions.*
+*Selected projects, independent productions and collaborative assignments.*
 
-| ID | OPERATION | RECORD |
+| OPERATION ID | PROJECT | OPERATIONAL SCOPE |
 |:---|:---|:---|
-| `001` | N9 STUDIO | Independent web development & visual design |
-| `002` | UDINESE BRASIL | Custom interfaces, player profiles & interactive widgets |
-| `003` | GRAPHIC OPS | Visual identities, editorial layouts & event graphics |
-
-**EXTERNAL PROJECT ACCESS:** [UDINESE BRASIL](https://udinesebrasil.blogspot.com)
+| `OP_001` | N9 STUDIO | Independent web development & visual design |
+| `OP_002` | GRAPHIC OPERATIONS | Visual identities, editorial layouts & event graphics |
 
 ---
 
-## `04 // PASSIVE TRAITS`
+## `04 // OPERATING PRINCIPLES`
 
-*Behavioral patterns and inherent characteristics.*
+*Professional methodology, working standards and decision-making principles.*
 
-- Independent thinking
-- Multidisciplinary perspective
-- Attention to detail
-- Self-directed learning
-- Experimental approach
-- Preference for unconventional solutions
-- Strong inclination towards creative autonomy
+- Independent thinking and autonomous execution.
+- Multidisciplinary research and problem-solving.
+- Precision in visual and technical implementation.
+- Continuous learning and experimental development.
+- Critical thinking and unconventional approaches.
+- Creative autonomy and intentional production.
+- Opposition to fascism, Nazism and all forms of intolerance.
+
+**PRIMARY DIRECTIVE**
+
+<img src="https://img.shields.io/badge/NO_UNNECESSARY_NOISE-00FF9C?style=flat-square&labelColor=090909" />
+<img src="https://img.shields.io/badge/NO_DISPOSABLE_SOLUTIONS-00D9FF?style=flat-square&labelColor=090909" />
+
+Build with intention. Think independently. Maintain integrity.
 
 ---
 
-## `05 // PERSONAL ARCHIVE`
+## `05 // PRIVATE ARCHIVE`
 
-**`[ FILE_001 ] INTERESTS & REFERENCES`**
+**`[ ARCHIVE_001 ] CULTURAL REFERENCES`**
 
-- Literature, poetry & philosophy
-- Medieval history & dark romanticism
-- Old internet culture & digital nostalgia
-- Typography & visual experimentation
-- Music, cinema & independent art
-- Nature, astronomy & mythology
+- Literature, poetry & philosophy.
+- Medieval history & dark romanticism.
+- Old internet culture & digital nostalgia.
+- Typography & visual experimentation.
+- Music, cinema & independent art.
+- Nature, astronomy & mythology.
 
-**`[ FILE_002 ] CLASSIFIED NOTES`**
+**`[ ARCHIVE_002 ] PERSONAL RECORDS`**
 
-| RECORD | ENTRY |
+| CLASSIFICATION | ENTRY |
 |:---|:---|
 | `MOTTO` | Create independently. Think critically. |
 | `ENVIRONMENT` | Quiet / Nocturnal |
-| `WORKING METHOD` | Independent / Remote / International |
-| `OPPOSED TO` | Fascism, Nazism and all forms of intolerance |
-| `CORE DIRECTIVE` | No unnecessary noise. No disposable templates. Build with intention. |
+| `PREFERRED MODE` | Independent / Remote |
+| `CREATIVE METHOD` | Research / Experimentation / Execution |
+| `PHILOSOPHY` | Autonomy through knowledge. |
 
 ---
 
-## `06 // CELESTIAL PROFILE`
+## `06 // ARCANA CAELESTIA`
 
-*Astrological alignment and celestial coordinates.*
+*Ancient celestial designations // planetary correspondences.*
 
-| ELEMENT | RECORD |
+| CELESTIAL BODY | ANCIENT DESIGNATION |
 |:---|:---|
-| `SUN` | Cancer ♋ |
-| `MOON` | Aries ♈ |
-| `RISING` | Taurus ♉ |
-| `VENUS` | Gemini ♊ |
-| `ELEMENT` | Water / Cardinal |
-| `RULING PLANET` | Moon |
-| `CELESTIAL ARCHETYPE` | The Moonchild |
+| `SOLAR HOUSE` | The Crab |
+| `LUNAR HOUSE` | The Ram |
+| `RISING HOUSE` | The Bull |
+| `VENUSIAN HOUSE` | The Twins |
+| `ELEMENTAL ORDER` | Water |
+| `CELESTIAL MODE` | Cardinal |
+| `GOVERNING BODY` | Luna |
+| `ARCANE DESIGNATION` | Moonchild |
 
-`COSMIC NOTE:` Emotional depth, independent instincts and an unconventional mind.
+`ARCHIVE NOTE // 006`
+
+A mutable consciousness beneath a fixed celestial order. Instinct governed by neither silence nor reason.
+
+<img src="https://img.shields.io/badge/ASTRAL_RECORD-SEALED-A855F7?style=flat-square&labelColor=090909" />
+
+`END OF TRANSMISSION`
 
 ---
 
-## `07 // EXTERNAL CONNECTIONS`
+## `07 // AUTHORIZED ACCESS POINTS`
 
-*Authorized communication channels and external access points.*
+*Verified public channels and professional communication endpoints.*
 
 | NETWORK | ACCESS POINT |
 |:---|:---|
-| `GITHUB` | [@lee-cavalcanti](https://github.com/lee-cavalcanti) |
-| `LINKEDIN` | [in/leecavalcanti](https://www.linkedin.com/in/leecavalcanti/) |
-| `PORTFOLIO` | [leecavalcanti.carrd.co](https://leecavalcanti.carrd.co/) |
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+| <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" /> | [@lee-cavalcanti](https://github.com/lee-cavalcanti) |
+| <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /> | [in/leecavalcanti](https://www.linkedin.com/in/leecavalcanti/) |
+| <img src="https://img.shields.io/badge/PORTFOLIO-00FF9C?style=flat-square&labelColor=090909" /> | [leecavalcanti.carrd.co](https://leecavalcanti.carrd.co/) |
 
-`END OF CLASSIFIED RECORD`
+---
 
-**N9 // INDEPENDENT BY DESIGN**
+<div align="center">
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<img src="https://img.shields.io/badge/N9-INDEPENDENT_BY_DESIGN-00FF9C?style=for-the-badge&labelColor=090909" />
+
+<br><br>
+
+`END OF PERSONNEL DOSSIER`
 
 `FILE_001 :: ARCHIVED IN THE PRESENT`
+
+<img src="https://img.shields.io/badge/SYSTEM_STATUS-OPERATIONAL-00D9FF?style=flat-square&labelColor=090909" />
+
+<br><br>
 
 <sub>© 2026 — LEE CAVALCANTI · ALL RECORDS SUBJECT TO REVISION.</sub>
 
