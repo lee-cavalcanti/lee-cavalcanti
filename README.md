@@ -1,7 +1,6 @@
+# N9 — LEE CAVALCANTI
 
 <div align="center">
-
-# N9 — LEE CAVALCANTI
 
 **INDEPENDENT CREATIVE PRACTICE**
 
