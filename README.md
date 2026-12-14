@@ -110,7 +110,7 @@ A selection of independent projects, client work and creative collaborations.
 
 | CHANNEL | ENDPOINT |
 |:---|:---|
-| `PORTFOLIO` | [leecalmon.carrd.co](https://leecalmon.carrd.co/) |
+| `PORTFOLIO` | [leecavalcanti.carrd.co](https://leecavalcanti.carrd.co/) |
 | `LINKEDIN` | [linkedin.com/in/leecavalcanti](https://www.linkedin.com/in/leecavalcanti/) |
 | `EMAIL` | [leecalmon@gmail.com](mailto:leecalmon@gmail.com) |
 | `GITHUB` | [github.com/lee-cavalcanti](https://github.com/lee-cavalcanti) |
