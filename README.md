@@ -1,3 +1,4 @@
+
 # N9 — LEE CAVALCANTI
 
 <div align="center">
@@ -74,6 +75,7 @@ I approach each project as an opportunity to combine thoughtful structure, disti
 
 ---
 
+
 ## `03 // SELECTED WORK`
 
 A selection of independent projects, client work and creative collaborations.
@@ -82,7 +84,6 @@ A selection of independent projects, client work and creative collaborations.
 |:---|:---|:---:|
 | [**PRODUZAÊ**](https://lee-cavalcanti.github.io/produzae-website/) | Custom institutional website · Design & front-end development | 2026 |
 | [**PROJECT ARCHIVE**](https://lee-cavalcanti.github.io/project-archive/) | Independent digital archive · Interface & development | 2026 |
-| **UDINESE BRASIL** | Custom HTML/CSS widgets, squad rosters and player cards | Ongoing |
 | **VISUAL & EDITORIAL WORK** | Visual identities, publications, posters and graphic communication | Selected |
 
 ---
